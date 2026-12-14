@@ -7,17 +7,17 @@
   "main": "index.js",
   "module": "esm/index.js",
   "types": "index.d.ts",
-  "homepage": "https://github.com/city-of-san-francisco/sf-rag-utils",
+  "homepage": "https://github.com/san-francisco-data/sf-rag-utils",
   "publishConfig": {
     "access": "public",
     "directory": "dist"
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/city-of-san-francisco/sf-rag-utils"
+    "url": "https://github.com/san-francisco-data/sf-rag-utils"
   },
   "bugs": {
-    "url": "https://github.com/city-of-san-francisco/sf-rag-utils/issues"
+    "url": "https://github.com/san-francisco-data/sf-rag-utils/issues"
   },
   "exports": {
     ".": {
