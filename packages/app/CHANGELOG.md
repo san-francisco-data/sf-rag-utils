@@ -7,4 +7,4 @@ See [Conventional Commits](https://conventionalcommits.org) for commit guideline
 
 ### Features
 
-- add @sf-ai/app Next.js chat application ([66f5419](https://github.com/city-of-san-francisco/sf-rag-utils/commit/66f541980a0b4d153c498f260eac6279d5921ef9))
+- add @sf-ai/app Next.js chat application ([66f5419](https://github.com/san-francisco-data/sf-rag-utils/commit/66f541980a0b4d153c498f260eac6279d5921ef9))

@@ -1,15 +1,15 @@
 <p align="center" width="100%">
-  <img height="250" src="https://github.com/city-of-san-francisco/.github/blob/main/assets/logo.svg" />
+  <img height="250" src="https://github.com/san-francisco-data/.github/blob/main/assets/logo.svg" />
 </p>
 
 <p align="center" width="100%">
-   <a href="https://github.com/city-of-san-francisco/license"><img height="20" src="https://img.shields.io/badge/license-SF-blue.svg"/></a>
-   <a href="https://github.com/city-of-san-francisco/sf-rag-utils/actions/workflows/ci.yml"><img height="20" src="https://github.com/city-of-san-francisco/sf-rag-utils/actions/workflows/ci.yml/badge.svg" /></a>
-   <a href="https://www.npmjs.com/package/@sf-ai/rag-indexes"><img height="20" src="https://img.shields.io/github/package-json/v/city-of-san-francisco/sf-rag-utils?filename=packages%2Frag-indexes%2Fpackage.json"/></a>
+   <a href="https://github.com/san-francisco-data/license"><img height="20" src="https://img.shields.io/badge/license-SF-blue.svg"/></a>
+   <a href="https://github.com/san-francisco-data/sf-rag-utils/actions/workflows/ci.yml"><img height="20" src="https://github.com/san-francisco-data/sf-rag-utils/actions/workflows/ci.yml/badge.svg" /></a>
+   <a href="https://www.npmjs.com/package/@sf-ai/rag-indexes"><img height="20" src="https://img.shields.io/github/package-json/v/san-francisco-data/sf-rag-utils?filename=packages%2Frag-indexes%2Fpackage.json"/></a>
 </p>
 
 <p align="center" width="100%">
-  <a href="https://github.com/city-of-san-francisco/sf-rag-utils">A pgpm workspace for building agentic, database-driven AI applications for San Francisco Data.</a>
+  <a href="https://github.com/san-francisco-data/sf-rag-utils">A pgpm workspace for building agentic, database-driven AI applications for San Francisco Data.</a>
 </p>
 
 # @sf-ai/rag-indexes
@@ -94,4 +94,4 @@ SELECT rag.drop_vector_index('idx_rag_embedding_hnsw_...');
 
 ## License
 
-[SF License](https://github.com/city-of-san-francisco/license)
+[SF License](https://github.com/san-francisco-data/license)
